@@ -1,0 +1,20 @@
+.hydrogenium-equipment {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+}
+
+.hydrogenium-equipment figcaption strong {
+  display: block;
+  color: var(--heading);
+}
+
+@media (max-width: 700px) {
+  .hydrogenium-equipment {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .hydrogenium-equipment > figure {
+    width: min(100%, 320px);
+  }
+}
