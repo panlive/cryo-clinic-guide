@@ -1,0 +1,25 @@
+.hydro-layout .reflex-essence {
+  padding: 0 0 24px;
+  border-bottom: 0;
+}
+
+#hydro-programs .program-multiple-tariffs > summary {
+  grid-template-columns: 22px minmax(0, 1fr) 10px;
+}
+
+#hydro-programs .program-tariffs {
+  grid-column: 2;
+  grid-row: 2;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  justify-self: stretch;
+}
+
+#hydro-programs .program-tariffs .tariff-duration {
+  justify-self: start;
+  white-space: normal;
+}
+
+#hydro-programs .program-multiple-tariffs .hydro-chevron {
+  grid-column: 3;
+  grid-row: 1;
+}
