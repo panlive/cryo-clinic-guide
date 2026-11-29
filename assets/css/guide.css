@@ -1,17 +1,26 @@
 .guide-page main { padding-bottom: 32px; }
 .guide-page [hidden] { display: none !important; }
 .guide-home .site-header { flex-wrap: wrap; }
-.guide-home .guide-name { flex-basis: 100%; margin: 0 0 8px; font-size: 28px; font-weight: 600; }
+.guide-home .guide-name { flex-basis: 100%; margin: 0 0 8px; color: var(--ink); font-size: 32px; font-weight: 600; }
 .guide-home main { padding-top: 24px; }
 .guide-back { display: inline-flex; align-items: center; min-height: 44px; margin-block: 8px; }
 .guide-page .search-field { min-height: 48px; }
 .guide-page .search-field input { font-size: 16px; }
 .guide-page #clear { min-width: 44px; min-height: 44px; font-size: 23px; }
 .guide-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-#guide-browse.guide-grid { margin-top: 24px; }
+.guide-intro { max-width: 74ch; margin: 0 0 24px; color: var(--teal); font-size: 16px; line-height: 1.6; }
+.guide-home-grid { margin-top: 24px; }
+@media (min-width: 681px) {
+ .guide-home-grid > :nth-child(2) { grid-area: 2 / 1; }
+ .guide-home-grid > :nth-child(3) { grid-area: 1 / 2; }
+ .guide-home-grid > :nth-child(4) { grid-area: 2 / 2; }
+}
 .guide-tile, .guide-fact, .guide-program { background: #fff; border: 1px solid var(--line); border-radius: 16px; }
-.guide-tile { display: flex; flex-direction: column; padding: 24px; min-height: 180px; text-decoration: none; color: var(--heading); }
-.guide-tile:hover { border-color: var(--accent-mark); }
+.guide-tile { display: flex; flex-direction: column; padding: 24px; min-height: 180px; text-decoration: none; color: var(--ink); box-shadow: 0 3px 14px rgb(7 73 82 / 5%); }
+@media (prefers-reduced-motion: no-preference) {
+ .guide-tile { transition: border-color .2s ease, box-shadow .2s ease; }
+}
+.guide-tile:hover { border-color: var(--accent-mark); box-shadow: 0 6px 20px rgb(7 73 82 / 10%); }
 .guide-icon { width: 24px; height: 24px; }
 .guide-tile > .guide-icon:first-child { width: 36px; height: 36px; margin-bottom: 12px; }
 .guide-tile strong, .guide-program summary strong { font-size: 20px; font-weight: 600; line-height: 1.25; }
@@ -57,7 +66,8 @@
 @media (max-width: 680px) {
  .guide-grid { grid-template-columns: minmax(0, 1fr); }
  .guide-tile { min-height: 156px; }
- .guide-tile, .guide-program summary { padding: 16px; }
+ .guide-home .guide-name { font-size: 26px; }
+ .guide-program summary { padding: 16px; }
  .guest-record table, .guest-record tbody, .guest-record tr, .guest-record td { display: block; }
  .guest-record thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
  .guest-record tr { border-bottom: 1px solid var(--line); padding: 8px 0; }
