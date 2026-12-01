@@ -1,17 +1,25 @@
-.crownscope-pending {
-  color: var(--muted);
-  font-size: 16px;
-}
-
-.crownscope-benefits > div:last-child {
-  border-bottom: 0;
-}
-
-.reading-section:has(.crownscope-benefits) {
-  border-bottom: 0;
-}
-
 .equipment-with-tariffs img[src$="/crownscope-bioentech.png"] {
   width: 100%;
   filter: drop-shadow(0 5px 8px rgb(22 46 53 / 16%));
+}
+
+.crownscope-toggle {
+  margin-top: 20px;
+}
+
+.crownscope-section > summary {
+  min-height: 44px;
+  color: var(--heading);
+  font-size: 23px;
+  font-weight: 550;
+  line-height: 1.3;
+  cursor: pointer;
+}
+
+.crownscope-section-body {
+  padding-top: 12px;
+}
+
+@media (max-width: 700px) {
+  .crownscope-section > summary { font-size: 21px; }
 }
