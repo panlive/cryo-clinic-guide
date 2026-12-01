@@ -11,7 +11,7 @@ img.category-art{object-fit:contain}
 h1,h2,h3{color:var(--heading)}
 .intro h1{font-size:clamp(24px,3vw,34px);text-transform:uppercase}
 .category-title strong{color:var(--teal);font-weight:600}
-.category-title>span{color:var(--teal)}
+.category-title>span{color:#484848}
 
 /* Общая шапка и права на всех страницах. */
 .site-header{display:flex;align-items:center;justify-content:space-between;gap:24px;max-width:1104px;min-height:112px;margin:auto;padding:16px 0;border-bottom:1px solid var(--line)}.site-header img{display:block;height:auto;mix-blend-mode:multiply}.site-header .site-clinic{width:250px;max-width:100%}.site-header .site-resort{width:120px;filter:brightness(.78) contrast(1.8)}.site-footer{max-width:1104px;margin:0 auto;padding:24px 0;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
