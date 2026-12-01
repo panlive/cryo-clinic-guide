@@ -10,3 +10,8 @@
 .reading-section:has(.crownscope-benefits) {
   border-bottom: 0;
 }
+
+.equipment-with-tariffs img[src$="/crownscope-bioentech.png"] {
+  width: 100%;
+  filter: drop-shadow(0 5px 8px rgb(22 46 53 / 16%));
+}
