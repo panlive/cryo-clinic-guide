@@ -4,6 +4,7 @@
 .guide-home .guide-name { flex-basis: 100%; margin: 0 0 8px; color: var(--ink); font-size: 32px; font-weight: 600; }
 .guide-home main { padding-top: 16px; padding-bottom: 20px; }
 .guide-back { display: inline-flex; align-items: center; min-height: 44px; margin-block: 8px; }
+.guide-page .search { padding-top: 25px; }
 .guide-page .search-field { min-height: 46px; }
 .guide-page .search-field input { font-size: 16px; }
 .guide-page .search-field input { padding-block: 8px; }
