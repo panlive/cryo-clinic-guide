@@ -6,13 +6,13 @@
 .guide-back { display: inline-flex; align-items: center; min-height: 44px; margin-block: 8px; }
 .guide-page .search-field { min-height: 46px; }
 .guide-page .search-field input { font-size: 16px; }
-.guide-page .search label { margin-bottom: 4px; }
 .guide-page .search-field input { padding-block: 8px; }
 .guide-page #clear { min-width: 44px; min-height: 44px; font-size: 23px; }
 .guide-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-.guide-intro { margin: 0 0 8px; color: var(--teal); font-size: 16px; line-height: 1.6; }
+.guide-intro { margin: 0 0 12px; color: var(--teal); font-size: 16px; line-height: 1.6; }
 .guide-intro-purpose { display: block; }
-.guide-notice { margin: 0 0 12px; color: #783846; font-size: 16px; }
+.guide-notice { margin: 0 0 12px; color: var(--teal); font-size: 16px; font-weight: 600; }
+.guide-notice > span { text-decoration: underline; text-underline-offset: 3px; }
 .guide-home-grid { margin-top: 16px; }
 @media (min-width: 681px) {
  .guide-home .guide-tile { min-height: 144px; padding: 16px 20px; }
