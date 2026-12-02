@@ -1,7 +1,6 @@
 .guide-page main { padding-top: 16px; padding-bottom: 32px; }
 .guide-page [hidden] { display: none !important; }
-.guide-home .site-header { flex-wrap: wrap; }
-.guide-home .guide-name { flex-basis: 100%; margin: 0 0 8px; color: var(--ink); font-size: 32px; font-weight: 600; }
+.guide-home .guide-name { color: var(--ink); font-size: 32px; font-weight: 600; }
 .guide-home main { padding-bottom: 20px; }
 .guide-back { display: flex; width: fit-content; align-items: flex-start; min-height: 44px; margin: 0 0 8px; font-size: 16px; line-height: 1.6; }
 .guide-home .search { padding-top: 25px; }
