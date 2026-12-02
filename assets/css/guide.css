@@ -2,15 +2,23 @@
 .guide-page [hidden] { display: none !important; }
 .guide-home .site-header { flex-wrap: wrap; }
 .guide-home .guide-name { flex-basis: 100%; margin: 0 0 8px; color: var(--ink); font-size: 32px; font-weight: 600; }
-.guide-home main { padding-top: 24px; }
+.guide-home main { padding-top: 16px; padding-bottom: 20px; }
 .guide-back { display: inline-flex; align-items: center; min-height: 44px; margin-block: 8px; }
 .guide-page .search-field { min-height: 48px; }
 .guide-page .search-field input { font-size: 16px; }
+.guide-home .search { max-width: 640px; }
+.guide-home .search label { margin-bottom: 4px; }
+.guide-home .search-field { min-height: 46px; }
+.guide-home .search-field input { padding-block: 8px; }
 .guide-page #clear { min-width: 44px; min-height: 44px; font-size: 23px; }
 .guide-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-.guide-intro { max-width: 74ch; margin: 0 0 24px; color: var(--teal); font-size: 16px; line-height: 1.6; }
-.guide-home-grid { margin-top: 24px; }
+.guide-intro { margin: 0 0 8px; color: var(--teal); font-size: 16px; line-height: 1.6; }
+.guide-intro-purpose { display: block; }
+.guide-notice { margin: 0 0 12px; padding: 6px 12px; border-left: 3px solid var(--accent); border-radius: 8px; background: #edf8f7; color: var(--heading); font-size: 14px; }
+.guide-home-grid { margin-top: 16px; }
 @media (min-width: 681px) {
+ .guide-home .guide-tile { min-height: 144px; padding: 16px 20px; }
+ .guide-home .guide-tile > .guide-icon:first-child { width: 30px; height: 30px; margin-bottom: 8px; }
  .guide-home-grid > :nth-child(2) { grid-area: 2 / 1; }
  .guide-home-grid > :nth-child(3) { grid-area: 1 / 2; }
  .guide-home-grid > :nth-child(4) { grid-area: 2 / 2; }
