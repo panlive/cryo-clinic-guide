@@ -97,3 +97,6 @@
  .guest-record td:last-child::before { content: 'Подтверждённый результат'; }
 }
 .guide-page #clear img { display: block; width: 20px; height: 20px; margin: auto; }
+
+.guide-notice { display: flex; align-items: flex-start; gap: 7px; }
+.guide-notice svg { flex: 0 0 16px; margin-top: 3px; }
