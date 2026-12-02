@@ -57,10 +57,10 @@ nav a{color:#465e64}
 }
 
 /* Match the introductory heading across service articles. */
-.reading-section > h2,
-.reading-section > .section-heading > h2 {
+.layout main .reading-section > h2,
+.layout main .reading-section > .section-heading > h2 {
   font-size: 20px;
 }
-.reading-section > h2 {
+.layout main .reading-section > h2 {
   margin: 0 0 15px;
 }
