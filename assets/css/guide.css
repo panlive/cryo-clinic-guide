@@ -28,13 +28,26 @@
 .guide-tile > .guide-icon:last-child, .guide-program summary > .guide-icon { width: 20px; height: 20px; align-self: end; margin-top: auto; }
 .guide-article { font-size: 16px; line-height: 1.6; }
 .guide-page h1 { font-size: 28px; font-weight: 600; line-height: 1.25; }
-.guide-page h2 { font-size: 22px; font-weight: 600; line-height: 1.3; }
-.guide-page h3 { font-size: 18px; font-weight: 600; }
+.guide-article h2 { font-size: 20px; font-weight: 550; line-height: 1.3; letter-spacing: -.02em; }
+.guide-article h3 { font-size: 17px; font-weight: 600; }
 .guide-article section { margin-block: 28px; scroll-margin-top: 16px; }
-.guide-article h2, .guide-article h3 { margin: 0 0 10px; color: var(--heading); }
-.guide-article blockquote { margin: 12px 0; padding-left: 16px; border-left: 3px solid var(--accent); }
+.guide-article h2, .guide-article h3 { margin: 0 0 15px; color: var(--heading); }
+.guide-article blockquote {
+ margin: 0;
+ padding: 22px 25px;
+ border-radius: 12px;
+ border-left: 3px solid var(--accent);
+ background: #edf8f7;
+ font-size: 17px;
+ line-height: 1.7;
+}
 .guide-fact { padding: 16px; }
-.guide-fact p, .guide-article blockquote p { margin: 0; }
+.guide-fact p { margin: 0; }
+.guide-article blockquote p { margin: 0 0 14px; }
+.guide-article blockquote p:last-child { margin-bottom: 0; }
+@media (max-width: 700px) {
+ .guide-article blockquote { padding: 19px; font-size: 16px; }
+}
 .guide-links { list-style: none; padding: 0; margin-block: 16px; }
 .guide-links a { display: inline-flex; gap: 8px; align-items: center; min-height: 44px; }
 .guide-programs { align-items: start; margin-top: 24px; }
